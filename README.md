@@ -1,4 +1,4 @@
-# walletpassbuilder-com
+# WalletPassBuilder
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,141 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-walletpassbuilder-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://walletpassbuilder.com/
+WalletPassBuilder provides a platform to create, customize, and manage digital passes for Apple Wallet and Google Wallet. Businesses can build loyalty cards, membership cards, event tickets, coupons, and more without developing their own app. The service offers a live editor, real‑time updates, notifications, and integrations with tools like Stripe, Shopify, and Zapier. It includes a REST API for programmatic pass creation, webhook automation, and analytics, supporting data residency in the US or EU and compliance with GDPR and CCPA.
+
+**Areas:** Wallet Passes · Loyalty · Membership · Coupons · Gift Cards · Event Tickets · Digital Cards
+
+## WalletPassBuilder on APIs.io
+
+Everything profiled for WalletPassBuilder is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/walletpassbuilder-com/](https://apis.io/providers/walletpassbuilder-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [WalletPassBuilder Activity API](https://apis.io/apis/walletpassbuilder-com/walletpassbuilder-com-activity-api/) — The Activity API from WalletPassBuilder, for activity.
+- [WalletPassBuilder Credits API](https://apis.io/apis/walletpassbuilder-com/walletpassbuilder-com-credits-api/) — The Credits API from WalletPassBuilder, for credits.
+- [WalletPassBuilder Events API](https://apis.io/apis/walletpassbuilder-com/walletpassbuilder-com-events-api/) — The Events API from WalletPassBuilder, for events.
+- [WalletPassBuilder Loyalty API](https://apis.io/apis/walletpassbuilder-com/walletpassbuilder-com-loyalty-api/) — The Loyalty API from WalletPassBuilder, for loyalty.
+- [WalletPassBuilder Me API](https://apis.io/apis/walletpassbuilder-com/walletpassbuilder-com-me-api/) — The Me API from WalletPassBuilder, for me.
+- [WalletPassBuilder Notifications API](https://apis.io/apis/walletpassbuilder-com/walletpassbuilder-com-notifications-api/) — The Notifications API from WalletPassBuilder, for notifications.
+- [WalletPassBuilder Passes API](https://apis.io/apis/walletpassbuilder-com/walletpassbuilder-com-passes-api/) — The Passes API from WalletPassBuilder, for passes.
+- [WalletPassBuilder Places API](https://apis.io/apis/walletpassbuilder-com/walletpassbuilder-com-places-api/) — The Places API from WalletPassBuilder, for places.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [WalletPassBuilder Agentic Access](https://apis.io/agentic-access/walletpassbuilder-com/walletpassbuilder-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Notification](https://apis.io/schemas/walletpassbuilder-com/walletpassbuilder-com-notification/)
+- [NotificationSendResult](https://apis.io/schemas/walletpassbuilder-com/walletpassbuilder-com-notification-send-result/)
+- [PassListItem](https://apis.io/schemas/walletpassbuilder-com/walletpassbuilder-com-pass-list-item/)
+- [PassTemplate](https://apis.io/schemas/walletpassbuilder-com/walletpassbuilder-com-pass-template/)
+- [PublishedPass](https://apis.io/schemas/walletpassbuilder-com/walletpassbuilder-com-published-pass/)
+- [Recipient](https://apis.io/schemas/walletpassbuilder-com/walletpassbuilder-com-recipient/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Walletpassbuilder Com Context](https://apis.io/jsonld/walletpassbuilder-com/walletpassbuilder-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [WalletPassBuilder API Rules](https://apis.io/rules/walletpassbuilder-com/walletpassbuilder-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [WalletPassBuilder Authentication](https://apis.io/security/walletpassbuilder-com/walletpassbuilder-com-authentication/)
+- [WalletPassBuilder Domain Security](https://apis.io/security/walletpassbuilder-com/walletpassbuilder-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [WalletPassBuilder Plans Pricing](https://apis.io/plans/walletpassbuilder-com/walletpassbuilder-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://walletpassbuilder.com/)
+- [Documentation](https://walletpassbuilder.com/api-docs)
+- [Getting started](https://walletpassbuilder.com/start)
+- [API reference](https://walletpassbuilder.com/openapi.yaml)
+- [Pricing](https://walletpassbuilder.com/pricing)
+- [Support](https://walletpassbuilder.com/help/contact)
+- [Terms of service](https://walletpassbuilder.com/terms)
+- [Privacy policy](https://walletpassbuilder.com/privacy)
+- [GitHub](https://github.com/walletpassbuilder)
+
+## API Evangelist rating
+
+**Kin Score 54.8** — strong · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 68.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 51.7 |
+| Access clarity | 51.5 |
+
+**Agent readiness 55.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.0** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/walletpassbuilder-com/](https://apis.io/providers/walletpassbuilder-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for WalletPassBuilder: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/walletpassbuilder-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
